@@ -3,7 +3,7 @@ import { motion } from 'motion/react';
 const clients = [
   {
     id: 1,
-    image: 'https://img.sanishtech.com/u/04473110bf69ec0f1e443c335712766b.png',
+    image: '/assets/clients-logos.png',
     alt: 'Partner Companies Set 1'
   }
 ];

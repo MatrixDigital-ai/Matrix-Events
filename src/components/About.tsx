@@ -28,10 +28,9 @@ export default function About() {
           >
             <div className="relative rounded-2xl overflow-hidden shadow-2xl">
               <img 
-                src="https://storage.googleapis.com/demo-gcp-ai-studio-preview-assets/matrix-events-hero-1.jpg" 
-                alt="Matrix Events Awards Ceremony" 
+                src="/assets/about-tata-austram.png" 
+                alt="Matrix Events - Tata Austram" 
                 className="w-full h-auto object-cover"
-                referrerPolicy="no-referrer"
               />
               <div className="absolute inset-0 bg-gradient-to-tr from-navy-900/20 to-transparent"></div>
             </div>

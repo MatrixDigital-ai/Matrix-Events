@@ -6,10 +6,9 @@ export default function Hero() {
       {/* Background Image with Navy Gradient Overlay */}
       <div className="absolute inset-0 z-0">
         <img
-          src="https://storage.googleapis.com/demo-gcp-ai-studio-preview-assets/matrix-events-hero-2.jpg"
+          src="/assets/hero-bg.jpg"
           alt="Corporate Event"
           className="w-full h-full object-cover"
-          referrerPolicy="no-referrer"
         />
         <div className="absolute inset-0 bg-navy-900/60"></div>
         <div className="absolute inset-0 bg-gradient-to-t from-[#F8FAFC] via-transparent to-transparent"></div>

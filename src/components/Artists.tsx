@@ -3,27 +3,27 @@ import { Star } from 'lucide-react';
 
 const artists = [
   {
-    image: "https://img.sanishtech.com/u/526176728933cb883ab47baabc8b60ea.jpg",
+    image: "/assets/artist-sukhwinder.jpg",
     alt: "Sukhwinder Singh"
   },
   {
-    image: "https://img.sanishtech.com/u/145486b55196a68de887ff4da5534e86.jpg",
+    image: "/assets/artist-shreya.jpg",
     alt: "Shreya Ghoshal"
   },
   {
-    image: "https://img.sanishtech.com/u/27f7a308fb57bf5e78a841d55d1c97d6.jpg",
+    image: "/assets/artist-sonu.jpg",
     alt: "Sonu Nigam"
   },
   {
-    image: "https://img.sanishtech.com/u/23d68ca4614e80b7e9ce8a06ed306d57.jpg",
+    image: "/assets/artist-shaan.jpg",
     alt: "Shaan"
   },
   {
-    image: "https://img.sanishtech.com/u/c6ba1fb1bb34a7719e2129fac33d3f77.jpg",
+    image: "/assets/artist-ankit.jpg",
     alt: "Ankit Tiwari"
   },
   {
-    image: "https://img.sanishtech.com/u/ebec3ea5d2638871e93cf4a5b45bf410.png",
+    image: "/assets/artist-collage.png",
     alt: "Salim-Sulaiman, Salman Ali and more"
   }
 ];

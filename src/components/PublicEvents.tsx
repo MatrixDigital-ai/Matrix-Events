@@ -51,17 +51,23 @@ export default function PublicEvents() {
           <div className="absolute inset-y-0 right-0 w-24 bg-gradient-to-l from-slate-50 to-transparent z-10 pointer-events-none"></div>
           
           <div className="flex space-x-4 overflow-x-auto pb-8 pt-4 px-4 snap-x hide-scrollbar">
-            {[1, 2, 3, 4, 5, 6].map((i) => (
+            {[
+              '/assets/domestic-jamshedpur.jpg',
+              '/assets/domestic-jamshedpur2.jpg',
+              '/assets/domestic-event3.jpg',
+              '/assets/domestic-team.jpg',
+              '/assets/domestic-event4.jpg',
+              '/assets/about-tata-austram.png'
+            ].map((src, i) => (
               <motion.div 
                 key={i}
                 whileHover={{ scale: 1.05 }}
                 className="min-w-[300px] h-[200px] rounded-xl overflow-hidden shadow-md snap-center shrink-0"
               >
                 <img 
-                  src={`https://storage.googleapis.com/demo-gcp-ai-studio-preview-assets/matrix-events-hero-${(i % 2) + 1}.jpg`} 
+                  src={src} 
                   alt="Cultural Event" 
                   className="w-full h-full object-cover"
-                  referrerPolicy="no-referrer"
                 />
               </motion.div>
             ))}

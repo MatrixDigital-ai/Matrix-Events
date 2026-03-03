@@ -9,6 +9,8 @@ import About from './components/About';
 import DomesticEvents from './components/DomesticEvents';
 import PublicEvents from './components/PublicEvents';
 import InternationalEvents from './components/InternationalEvents';
+import Artists from './components/Artists';
+import Clients from './components/Clients';
 import Consulting from './components/Consulting';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
@@ -23,6 +25,8 @@ export default function App() {
         <DomesticEvents />
         <PublicEvents />
         <InternationalEvents />
+        <Artists />
+        <Clients />
         <Consulting />
         <Contact />
       </main>

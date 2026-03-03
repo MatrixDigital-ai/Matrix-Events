@@ -64,21 +64,21 @@ export default function DomesticEvents() {
               whileHover={{ scale: 1.02, rotate: -1 }}
               className="rounded-2xl overflow-hidden shadow-lg h-64 mt-8 relative group"
             >
-              <img src="https://storage.googleapis.com/demo-gcp-ai-studio-preview-assets/matrix-events-hero-1.jpg" alt="Event" className="w-full h-full object-cover" referrerPolicy="no-referrer" />
+              <img src="/assets/domestic-event4.jpg" alt="Domestic Event" className="w-full h-full object-cover" />
               <div className="absolute inset-0 bg-navy-900/0 group-hover:bg-navy-900/10 transition-colors duration-300"></div>
             </motion.div>
             <motion.div 
               whileHover={{ scale: 1.02, rotate: 1 }}
               className="rounded-2xl overflow-hidden shadow-lg h-80 relative group"
             >
-              <img src="https://storage.googleapis.com/demo-gcp-ai-studio-preview-assets/matrix-events-hero-2.jpg" alt="Event" className="w-full h-full object-cover" referrerPolicy="no-referrer" />
+              <img src="/assets/domestic-jamshedpur.jpg" alt="Jamshedpur Event" className="w-full h-full object-cover" />
               <div className="absolute inset-0 bg-navy-900/0 group-hover:bg-navy-900/10 transition-colors duration-300"></div>
             </motion.div>
             <motion.div 
               whileHover={{ scale: 1.02, rotate: 1 }}
               className="rounded-2xl overflow-hidden shadow-lg h-56 col-span-2 relative group"
             >
-              <img src="https://storage.googleapis.com/demo-gcp-ai-studio-preview-assets/matrix-events-hero-1.jpg" alt="Event" className="w-full h-full object-cover" referrerPolicy="no-referrer" />
+              <img src="/assets/domestic-team.jpg" alt="Team Event" className="w-full h-full object-cover" />
               <div className="absolute inset-0 bg-navy-900/0 group-hover:bg-navy-900/10 transition-colors duration-300"></div>
             </motion.div>
           </div>
